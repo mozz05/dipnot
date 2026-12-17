@@ -1,0 +1,3 @@
+﻿# Gömülü Java çalışma zamanı içeren uygulama klasörü (~75 MB); build.ps1 -App ile üretilir
+dist/app/
+*.class
